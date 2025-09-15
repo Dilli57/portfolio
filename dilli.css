@@ -1,0 +1,106 @@
+body{
+    width:1400px;
+    height:4000px;
+    background-color: bisque;
+}
+h{
+    font-size: 50px;
+    font-style: italic;
+}
+#babu{
+    font-size: 50px;
+    font-style: italic;
+    color: brown;
+}
+button {
+    position: absolute;
+    border-radius: 10px;
+    font-style: oblique;
+    left:700px;
+    top:25px;
+    background-color: honeydew;
+    
+
+}
+#dilli1{
+    position: absolute;
+    border-radius: 10px;
+    font-style: oblique;
+    left:800px;
+    top:25px;
+    background-color: honeydew;
+
+
+}
+#dilli2{
+    position: absolute;
+    border-radius: 10px;
+    font-style: oblique;
+    left:875px;
+    top:25px;
+    background-color: honeydew;
+
+}
+#dilli3{
+    position: absolute;
+    border-radius: 10px;
+    font-style: oblique;
+    left:975px;
+    top:25px;
+    background-color: honeydew;
+
+}
+h3{
+    font-size: 35px;
+    color:darkblue;
+    position: absolute;
+    left:400px;
+    top:200px;
+}
+h1{
+    font-size: 35px;
+    color:rgb(3, 40, 62);
+    position: absolute;
+    left:400px;
+    top:250px;
+}
+h2{
+     font-size: 20px;
+    color:rgb(3, 40, 62);
+    position: absolute;
+    left:400px;
+    top:300px;
+}
+#dilli4{
+    
+    position: absolute;
+    left:400px;
+    top:400px;
+     ;
+
+}
+img{
+    position: absolute;
+    width:200px;
+    height:200px;
+    left:750px;
+    top:185px;
+    border-radius:100px;
+    background  : whitesmoke ;
+}
+#Download{
+    position :absolute;
+    width:300px;
+    height:50px;
+    background-color: skyblue;
+    top:525px;
+    left:400px;
+}
+body{
+    
+    background-image: url('abstract-plexus-connection-background-animation-loop-transparent-background-with-alpha-channel-free-video.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
